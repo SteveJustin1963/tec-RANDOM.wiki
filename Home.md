@@ -28,5 +28,9 @@ Welcome to the tec-RANDOM wiki!
 
 ## References
 
+https://hackaday.com/2020/01/20/random-numbers-from-outer-space/
+
+
+
 ## Iterate, new hypotheses or predictions
 
